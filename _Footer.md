@@ -82,4 +82,4 @@ https://github.com/Danibart54/Projeto-DS2-/blob/main/TICKET%20MASTER.xlsx
 
 Foto do Diagrama de caso de Uso
 
-https://github.com/Danibart54/Projeto-DS2-/blob/main/image1.png
+![](https://github.com/Danibart54/Projeto-DS2-/blob/a0c60b2e74c16e937a3505373d439691e9aa8c76/image.png)
