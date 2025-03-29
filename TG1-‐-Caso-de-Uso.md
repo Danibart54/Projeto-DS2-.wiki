@@ -1,4 +1,4 @@
-enário de negócio
+Cenário de negócio
 
 Ticket Master precisa de um software robusto para auxiliar suas vendas online, facilitando a visualização dos eventos e a compra do cliente, e ajudando ao gerenciamento dos eventos para o Gestor de Vendas, para suprir a crescente demanda por ingressos digitais e à necessidade de fornecer um serviço rápido e eficiente aos seus usuários. Alguns detalhes requiridos pelo contratante são:
 
