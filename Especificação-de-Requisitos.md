@@ -40,9 +40,3 @@ Os requisitos funcionais definem as funcionalidades do sistema:
 	•	O sistema deve aplicar descontos para compras de múltiplos ingressos:
 	•	Compra de 2 ou mais ingressos: 10% de desconto.
 	•	Cada evento pode definir sua própria política de descontos.
-
-⸻
-
-4. Considerações Finais
-
-Este documento fornece um conjunto inicial de requisitos para o sistema. A modelagem mais detalhada pode incluir diagramas de caso de uso, fluxos de interação e protótipos de interface. Caso precise de ajustes ou detalhamentos, posso ajudar a refinar o documento.
