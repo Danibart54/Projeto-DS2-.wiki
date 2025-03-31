@@ -15,6 +15,7 @@ Os requisitos não funcionais descrevem atributos de qualidade e desempenho do s
 
 ⸻
 
+
 3. Requisitos Funcionais
 
 Os requisitos funcionais definem as funcionalidades do sistema:
@@ -30,6 +31,7 @@ Os requisitos funcionais definem as funcionalidades do sistema:
 	•	O sistema deve contar com uma aba de notícias para divulgação de novidades e informações relevantes.
 	•	Deve haver um botão de contatos para que os usuários possam entrar em contato com o suporte.
 
+![image](https://github.com/user-attachments/assets/2f7f071f-22e8-4c37-abac-a12fb5840180)
 
 3.3 Regras de negocio
 
