@@ -1,1 +1,1 @@
-asdasdas
+![](https://github.com/Danibart54/Projeto-DS2-/blob/d6fbb25d07fc2de4d533a086e1d1350150985ffa/diagramaComponentes.png)
